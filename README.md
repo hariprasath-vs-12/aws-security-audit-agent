@@ -37,11 +37,6 @@ boto3, Gemini API, Python 3.12
 ## Screenshots
 See `docs/screenshots/`.
 
-## Future improvements
-- Terraform deployment
-- Multi-region scanning
-- Auto-remediation with approval
-- Integration with AWS Security Hub
 
 ## Author
 Hariprasath VS
